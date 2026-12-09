@@ -1,0 +1,14 @@
+
+
+# Ignore installed dependencies
+node_modules/
+
+# Ignore compiled JavaScript output
+dist/
+
+# Ignore environment variables
+.env
+
+# Ignore operating system files
+.DS_Store
+Thumbs.db
